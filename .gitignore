@@ -5,3 +5,6 @@ __pycache__
 wget-log
 logs
 .vscode
+generated_files/
+cp_model
+UTMOS_demo

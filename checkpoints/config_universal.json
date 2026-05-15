@@ -20,8 +20,8 @@
     "hop_size": 100,
     "win_size": 400,
 
-    "amp_chn":48,
-    "ang_chn":16,
+    "amp_chn":32,
+    "ang_chn":24,
     "n_heads":4,
     "amp_attnhead_dim":12,
     "ang_attnhead_dim":6,

@@ -7,7 +7,7 @@ Authors: Chengzhong Wang, Andong Li, Dingding Yao and Junfeng Li*
 
 A manifold-aware magnitude–phase dual-stream framework is proposed, that enforces **Global Rotation Equivariance (GRE)** in the phase stream, enabling robust phase modeling with strong generalization across denoising, dereverberation, bandwidth extension, and mixed distortions.
 
-Training logs, audio samples and supplementary analysis: https://wangchengzhong.github.io/RENet-Supplementary-Materials/
+Training logs, audio samples and supplementary analysis: https://wangchengzhong.github.io/GRENet-Supplementary-Materials/
 
 ---
 
@@ -19,27 +19,6 @@ Training logs, audio samples and supplementary analysis: https://wangchengzhong.
 
 ---
 
-## 🚀 News: Deployment
-For practical deployment, we provide a streaming version of the model.
-
-This model is not designed for extremely compute-limited edge devices (it requires >30G MACs/s). It is better suited for cloud-side deployment where high-quality real-time universal speech restoration is required (typical latency: ~25 ms).
-
-Use the following commands for streaming training and inference:
-
-### Streaming Version Training
-```
-python -m streaming.train_universal_streaming --config streaming/config.json
-```
-
-### Streaming Inference
-```
-python -m streaming.demo_app  --input_wav /your/path/to/wav --cuda_graph
-```
-
-Note:
-- The code under `streaming/` is an initial streaming implementation and is intended for further optimization.
-
----
 
 ## Method Overview
 
@@ -79,7 +58,7 @@ We evaluate on three settings:
 | Griffin-Lim | - | - | 4.23 | -17.07 | 0.342 | 90.07 |
 | DiffPhase | 65.6 | 3330 | 4.41 | -11.75 | 0.230 | 85.66 |
 | MP-SENet Up.* | 1.99 | 38.80 | 4.60 | 14.64 | 0.058 | 11.38 |
-| SEMamba* | 1.88 | 38.01 | 4.59 | 13.63 | 0.059 | 12.46 |
+| SEMamba* | 1.88 | 28.39 | 4.59 | 13.63 | 0.059 | 12.46 |
 | **Proposed (Small)** | **0.90** | **22.89** | **4.61** | **16.03** | **0.044** | **8.47** |
 
 \* Single phase decoder for phase retrieval.
