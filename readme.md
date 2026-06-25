@@ -1,7 +1,7 @@
 # Global Rotation Equivariance Phase Modeling for Speech Enhancement with Deep Magnitude-Phase Interaction
 This repository hosts the official implementation for the paper:
 
-[**Global Rotation Equivariant Phase Modeling for Speech Enhancement with Deep Magnitude-Phase Interaction**](https://arxiv.org/abs/2602.08556) (submitted to IEEE TASLP).
+[**Global Rotation Equivariant Phase Modeling for Speech Enhancement with Deep Magnitude-Phase Interaction**](https://arxiv.org/abs/2602.08556) (Accepted to IEEE TASLP).
 
 Authors: Chengzhong Wang, Andong Li, Dingding Yao and Junfeng Li*
 
